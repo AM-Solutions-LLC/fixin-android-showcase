@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="888" height="412" viewBox="0 0 888 412" role="img" aria-label="Architecture diagram. Android: a photo or description (camera, Photo Picker, the share sheet, or typed words) goes to the diagnosis engine; an optional OBD-II reader (Bluetooth LE or Classic, read-only, cars only) adds live data to car results; launcher shortcuts and the Active Repair notification follow the repair in progress. In the app, offline: the diagnosis engine runs in TensorFlow Lite on the phone and produces a result (match strength, safety warning, parts and tools, repair guides), which goes into History, Projects, Worksheets and the Garage. Online: engine packs from a signed catalog are checked on the phone before they replace the engine, and an optional fixin account handles sign-in, backup and restore.">
+<defs><style>
+ .flow{stroke-dasharray:4 5;animation:fl 1.4s linear infinite} @keyframes fl{to{stroke-dashoffset:-9}}
+ @media (prefers-reduced-motion: reduce){.flow{animation:none}}
+</style></defs>
+<rect width="888" height="412" rx="18" fill="#05060d"/>
+<rect x="0.5" y="0.5" width="887" height="411" rx="18" fill="none" stroke="#3E48DA" stroke-opacity="0.35"/>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+ <text x="24" y="40" fill="#9B95AD" font-size="14" font-weight="700" letter-spacing="2">HOW FIXIN FOR ANDROID FITS TOGETHER</text>
+ <rect x="600.7" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="610.7" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">ONLINE</text>
+ <rect x="307.3" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="317.3" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">IN THE APP, OFFLINE</text>
+ <rect x="14.0" y="62" width="273.3" height="310" rx="16" fill="#FFFFFF" fill-opacity="0.035" stroke="#3E48DA" stroke-opacity="0.35"/>
+ <text x="24.0" y="84" fill="#9B95AD" font-size="12" font-weight="700" letter-spacing="1.8">ANDROID</text>
+ <rect x="24.0" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Photo or description</text>
+ <text x="38.0" y="142.0" fill="#4A4F6A" font-size="12.5">camera, Photo Picker, share sheet,</text>
+ <text x="38.0" y="158.0" fill="#4A4F6A" font-size="12.5">or typed words</text>
+ <rect x="24.0" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="216.0" fill="#1C298D" font-size="15" font-weight="700">OBD-II reader</text>
+ <text x="38.0" y="236.0" fill="#4A4F6A" font-size="12.5">Bluetooth LE or Classic,</text>
+ <text x="38.0" y="252.0" fill="#4A4F6A" font-size="12.5">read-only, cars only</text>
+ <rect x="24.0" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="38.0" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Shortcuts and notification</text>
+ <text x="38.0" y="330.0" fill="#4A4F6A" font-size="12.5">launcher shortcuts, Active Repair</text>
+ <text x="38.0" y="346.0" fill="#4A4F6A" font-size="12.5">notification</text>
+ <rect x="317.3" y="98.0" width="253.3" height="72" rx="12" fill="#3E48DA"/>
+ <text x="331.3" y="122.0" fill="#FFFFFF" font-size="15" font-weight="700">Diagnosis engine</text>
+ <text x="331.3" y="142.0" fill="#DCE0FF" font-size="12.5">TensorFlow Lite on the phone, no</text>
+ <text x="331.3" y="158.0" fill="#DCE0FF" font-size="12.5">connection needed</text>
+ <rect x="317.3" y="192.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="216.0" fill="#1C298D" font-size="15" font-weight="700">Result</text>
+ <text x="331.3" y="236.0" fill="#4A4F6A" font-size="12.5">match strength, safety warning,</text>
+ <text x="331.3" y="252.0" fill="#4A4F6A" font-size="12.5">parts and tools, guides</text>
+ <rect x="317.3" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="331.3" y="310.0" fill="#1C298D" font-size="15" font-weight="700">Keep track</text>
+ <text x="331.3" y="330.0" fill="#4A4F6A" font-size="12.5">History, Projects, Worksheets,</text>
+ <text x="331.3" y="346.0" fill="#4A4F6A" font-size="12.5">Garage</text>
+ <rect x="610.7" y="98.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="122.0" fill="#1C298D" font-size="15" font-weight="700">Engine packs</text>
+ <text x="624.7" y="142.0" fill="#4A4F6A" font-size="12.5">listed in a signed catalog,</text>
+ <text x="624.7" y="158.0" fill="#4A4F6A" font-size="12.5">checked on the phone</text>
+ <rect x="610.7" y="286.0" width="253.3" height="72" rx="12" fill="#F4F5FB"/>
+ <text x="624.7" y="310.0" fill="#1C298D" font-size="15" font-weight="700">fixin account</text>
+ <text x="624.7" y="330.0" fill="#4A4F6A" font-size="12.5">optional: sign-in, backup and</text>
+ <text x="624.7" y="346.0" fill="#4A4F6A" font-size="12.5">restore</text>
+ <path class="flow" d="M279.3 134.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 129.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M444.0 172.0V188.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M439.0 183.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M279.3 228.0H313.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M308.3 223.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M444.0 266.0V282.0" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M439.0 277.0l5 5 5-5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M608.7 134.0H574.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M579.7 129.0l-5 5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M572.7 322.0H606.7" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M601.7 317.0l5 5-5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path class="flow" d="M315.3 322.0H281.3" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round"/><path d="M286.3 317.0l-5 5 5 5" fill="none" stroke="#8B95F2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="24" y="394" fill="#6E6987" font-size="12">A diagnosis needs no connection, and an account is optional.</text>
+</g>
+</svg>
